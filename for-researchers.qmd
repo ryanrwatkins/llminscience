@@ -154,6 +154,8 @@ Recommend Additions/Subtractions/Edits
 
 Use the checklists below (depending on your use case) to verify that you are reporting the minimal required information for the transparent and reproducible use of LLMs (or genAI) in your research publications and report.
 
+For research involving AI agents, [ACORN: AI CO-Scientist Reporting Norms](https://acorn-checklist.github.io/index.html) offers a complementary checklist for documenting agent contributions, decisions, and reproducibility. ACORN is also available as an agent skill that can draft the checklist for a researcher to review, revise, and approve.
+
 Recommend Additions/Subtractions/Edits
 
 **Used LLM (or genAI) *Without* Parameter Adjustments**
